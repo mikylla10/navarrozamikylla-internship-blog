@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Me · The Intern</title>
+<meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Weekly Journal</a>
+      <a href="organization.html">Organization</a>
+      <a href="about.html" aria-current="page">About Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ABOUT ME -->
+<section class="page" id="about" aria-label="About me">
+  <div class="band">
+    <div class="wrap split rev">
+      <div>
+        <p class="eyebrow">The intern</p>
+        <h1>About <em>Me</em></h1>
+        <p class="intro-note">[A short introduction about yourself, two or three sentences on who you are and what you bring.]</p>
+
+        <div class="acc" style="margin-top:32px">
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="a-school" id="b-school">Course and school <span class="plus" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="a-school" role="region" aria-labelledby="b-school" hidden>
+              <p>[Your course, school and year level.]</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="a-goals" id="b-goals">Goals <span class="plus" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="a-goals" role="region" aria-labelledby="b-goals" hidden>
+              <p>[What you want to learn or build during the training.]</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false" aria-controls="a-skills" id="b-skills">Skills <span class="plus" aria-hidden="true"></span></button>
+            <div class="acc-panel" id="a-skills" role="region" aria-labelledby="b-skills" hidden>
+              <p>[Tools and strengths you use, such as spreadsheets, writing or languages.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="pic" role="img" aria-label="Your photo placeholder">Your photo</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Weekly Journal</a>
+      <a href="organization.html">Organization</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <small>Week 6 of 15 · On-the-job training</small>
+    <button class="link-btn" id="to-top">Back to top</button>
+  </div>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/about.js"></script>
+</body>
+</html>

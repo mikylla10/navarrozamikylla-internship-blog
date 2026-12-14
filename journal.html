@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly Journal · The Intern</title>
+<meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="journal.html" aria-current="page">Weekly Journal</a>
+      <a href="organization.html">Organization</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- JOURNAL -->
+<section class="page" id="journal" aria-label="Weekly journal">
+  <div class="band">
+    <div class="wrap">
+      <div id="folder-list">
+        <div class="journal-head">
+          <p class="eyebrow">Weekly journal</p>
+          <h1>My <em>journal</em></h1>
+          <p>Pick a folder to read.</p>
+        </div>
+        <div class="folders" id="folders"></div>
+      </div>
+
+      <div id="folder-view" hidden>
+        <button class="btn back" id="back">← All folders</button>
+        <div class="folder-view-head">
+          <p class="eyebrow" id="fv-range"></p>
+          <h1 id="fv-title"></h1>
+        </div>
+        <div class="weeks" id="weeks" role="group" aria-label="Weeks in this folder"></div>
+        <article class="entry" id="entry">
+          <div class="pic" role="img" aria-label="Week photo placeholder">Week photo</div>
+          <div class="entry-body">
+            <div class="meta">
+              <div class="avatar" aria-hidden="true">TI</div>
+              <div><strong>The Intern</strong><span id="entry-date"></span> · <span>3 min read</span></div>
+            </div>
+            <h2 id="entry-title"></h2>
+            <p class="summary" id="entry-summary"></p>
+            <div id="entry-body"></div>
+            <div class="actions">
+              <button class="act" id="act-heart" aria-pressed="false" aria-label="Like this week"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg><span id="heart-count">0</span></button>
+              <button class="act" id="act-comment" aria-expanded="false" aria-controls="comments" aria-label="Comments"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg><span id="comment-count">0</span></button>
+              <span class="act static" aria-label="Views"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><span id="view-count">0</span></span>
+            </div>
+            <div class="comments" id="comments" hidden>
+              <form id="comment-form">
+                <label for="comment-text" class="sr">Write a comment</label>
+                <textarea id="comment-text" rows="2" placeholder="Write a comment…"></textarea>
+                <button class="btn solid small" type="submit">Post</button>
+              </form>
+              <ul id="comment-list"></ul>
+            </div>
+          </div>
+        </article>
+        <div class="week-nav">
+          <button class="btn" id="week-prev">← Previous week</button>
+          <button class="btn" id="week-next">Next week →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Weekly Journal</a>
+      <a href="organization.html">Organization</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <small>Week 6 of 15 · On-the-job training</small>
+    <button class="link-btn" id="to-top">Back to top</button>
+  </div>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/journal.js"></script>
+</body>
+</html>

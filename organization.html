@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Organization · The Intern</title>
+<meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Weekly Journal</a>
+      <a href="organization.html" aria-current="page">Organization</a>
+      <a href="about.html">About Me</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ORGANIZATION -->
+<section class="page" id="organization" aria-label="Organization">
+  <div class="band">
+    <div class="wrap split">
+      <div class="pic sticky" role="img" aria-label="Office photo placeholder">Office photo</div>
+      <div>
+        <p class="eyebrow">Where I work</p>
+        <h1>The <em>Organization</em></h1>
+        <p class="intro-note">Department of Education, Schools Division Office of Sorsogon City.</p>
+
+        <div class="tabs" role="tablist" aria-label="Organization sections">
+          <button class="tab" role="tab" id="tab-office" aria-selected="true" aria-controls="p-office">About the office</button>
+          <button class="tab" role="tab" id="tab-dept" aria-selected="false" aria-controls="p-dept">My department</button>
+          <button class="tab" role="tab" id="tab-role" aria-selected="false" aria-controls="p-role">My role</button>
+          <button class="tab" role="tab" id="tab-sup" aria-selected="false" aria-controls="p-sup">Supervisor</button>
+        </div>
+
+        <div class="panel-box" role="tabpanel" id="p-office" aria-labelledby="tab-office">
+          <dl>
+            <dt>What it does</dt>
+            <dd>Keeps records, prepares monthly reports and answers questions from visitors and other offices.</dd>
+            <dt>Location</dt>
+            <dd>[Office address], Floor 2, Room 204</dd>
+          </dl>
+        </div>
+        <div class="panel-box" role="tabpanel" id="p-dept" aria-labelledby="tab-dept" hidden>
+          <h3>Administration</h3>
+          <p>The department coordinates schedules, supplies and the filing system used by every team in the office.</p>
+        </div>
+        <div class="panel-box" role="tabpanel" id="p-role" aria-labelledby="tab-role" hidden>
+          <h3>Office intern</h3>
+          <p>I support daily filing, data entry and front-desk support, and I help prepare the weekly summary.</p>
+        </div>
+        <div class="panel-box" role="tabpanel" id="p-sup" aria-labelledby="tab-sup" hidden>
+          <h3>[Supervisor name]</h3>
+          <p>My supervisor reviews my work each week, gives feedback on what to improve, and checks in on new tasks.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="band" aria-labelledby="mvv-title">
+    <div class="wrap">
+      <div class="mvv-head">
+        <div class="logos">
+          <div class="pic logo-slot" role="img" aria-label="DepEd logo placeholder">DepEd logo</div>
+          <div class="pic logo-slot" role="img" aria-label="Schools Division seal placeholder">Division seal</div>
+        </div>
+        <p class="eyebrow">Our foundation</p>
+        <h2 id="mvv-title">Department of Education <em>Schools Division Office of Sorsogon City</em></h2>
+      </div>
+      <div class="mvv-grid">
+        <article class="mvv-card">
+          <h3>Mission</h3>
+          <p>To protect and promote the right of every Filipino to quality, equitable, culture-based, and complete basic education where:</p>
+          <ul>
+            <li>Students learn in a child-friendly, gender-sensitive, safe, and motivating environment.</li>
+            <li>Teachers facilitate learning and constantly nurture every learner.</li>
+            <li>Administrators and staff ensure an enabling and supportive environment.</li>
+            <li>Family, community, and stakeholders share responsibility for developing life-long learners.</li>
+          </ul>
+        </article>
+        <article class="mvv-card">
+          <h3>Vision</h3>
+          <p>We dream of Filipinos who passionately love their country and whose values and competencies enable them to realize their full potential and contribute meaningfully to building the nation.</p>
+          <p>As a learner-centered public institution, the Department of Education continuously improves itself to better serve stakeholders.</p>
+        </article>
+      </div>
+      <section class="core" aria-labelledby="core-title">
+        <h3 id="core-title">Core values</h3>
+        <ol class="values-list">
+          <li>Maka-Diyos</li>
+          <li>Maka-Tao</li>
+          <li>Makakalikasan</li>
+          <li>at Makabansa</li>
+        </ol>
+      </section>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="journal.html">Weekly Journal</a>
+      <a href="organization.html">Organization</a>
+      <a href="about.html">About Me</a>
+    </nav>
+    <small>Week 6 of 15 · On-the-job training</small>
+    <button class="link-btn" id="to-top">Back to top</button>
+  </div>
+</footer>
+
+<script src="js/common.js"></script>
+<script src="js/organization.js"></script>
+</body>
+</html>
