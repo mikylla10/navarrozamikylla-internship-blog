@@ -1,36 +1,66 @@
-/* Home page: moment cards and takeaway carousel */
+/* Home page: highlights carousel and takeaway carousel */
 (function () {
   var $ = function (s) { return document.querySelector(s); };
-  var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
 
-  /* Moments: reveal the story behind a card */
-  var panel = $('#moment-panel');
-  $$('.moment').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      $$('.moment').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
-      btn.setAttribute('aria-pressed', 'true');
-      panel.innerHTML = '';
-      var p = document.createElement('p');
-      p.textContent = btn.getAttribute('data-text');
-      panel.appendChild(p);
-    });
-  });
-
-  /* Takeaway carousel */
   var takeaways = [
-    'Ask early. A short question now saves hours of guessing later.',
-    'Good work lives in the details. Check the small things twice.',
-    'Every task teaches something, even the ones that feel minor.'
+    '<span class="tk-title">Respect</span>Treating colleagues, supervisors, and everyone in the workplace with courtesy and consideration builds positive working relationships.',
+    '<span class="tk-title">Willingness to Learn</span>Every new task is an opportunity to learn something valuable, even when it seems simple.',
+    '<span class="tk-title">Adaptability</span>Being open to instructions and new responsibilities makes adjusting to the workplace easier.',
+    '<span class="tk-title">Attention to Detail</span>Small tasks require care and accuracy, especially when handling important office documents.',
+    '<span class="tk-title">Responsibility</span>Every assigned task deserves commitment, regardless of how simple or routine it may seem.'
   ];
   var current = 0;
   var textEl = $('#slide-text');
-  var dotBtns = $$('#dots button');
+  var labelEl = $('.takeaway .label');
+  var dotsEl = $('#dots');
+  dotsEl.innerHTML = '';
+  var dotBtns = takeaways.map(function (_, k) {
+    var d = document.createElement('button');
+    d.setAttribute('aria-label', 'Takeaway ' + (k + 1));
+    d.addEventListener('click', function () { showTakeaway(k); });
+    dotsEl.appendChild(d);
+    return d;
+  });
   function showTakeaway(i) {
     current = (i + takeaways.length) % takeaways.length;
-    textEl.textContent = takeaways[current];
+    textEl.innerHTML = takeaways[current];
+    labelEl.textContent = '0' + (current + 1) + ' / My biggest takeaway';
     dotBtns.forEach(function (d, k) { d.setAttribute('aria-current', k === current ? 'true' : 'false'); });
   }
   $('#prev').addEventListener('click', function () { showTakeaway(current - 1); });
   $('#next').addEventListener('click', function () { showTakeaway(current + 1); });
-  dotBtns.forEach(function (d, k) { d.addEventListener('click', function () { showTakeaway(k); }); });
+  showTakeaway(0);
+})();
+
+/* Highlights: 3D cover-flow carousel */
+(function () {
+  var cf = document.getElementById('cf');
+  if (!cf) { return; }
+  var cards = Array.prototype.slice.call(cf.querySelectorAll('.cf-card'));
+  var dots = document.getElementById('cf-dots');
+  var n = cards.length, cur = 0;
+  cards.forEach(function (_, i) {
+    var b = document.createElement('button');
+    b.setAttribute('aria-label', 'Highlight ' + (i + 1));
+    b.addEventListener('click', function () { go(i); });
+    dots.appendChild(b);
+  });
+  function go(i) { cur = (i + n) % n; render(); }
+  function render() {
+    cards.forEach(function (c, i) {
+      var off = i - cur;
+      if (off > n / 2) { off -= n; }
+      if (off < -n / 2) { off += n; }
+      c.setAttribute('data-off', off);
+      c.setAttribute('aria-hidden', off !== 0 ? 'true' : 'false');
+      var v = c.querySelector('video');
+      if (v && off !== 0) { v.pause(); }
+    });
+    Array.prototype.forEach.call(dots.children, function (d, i) {
+      d.setAttribute('aria-current', i === cur ? 'true' : 'false');
+    });
+  }
+  document.getElementById('cf-prev').addEventListener('click', function () { go(cur - 1); });
+  document.getElementById('cf-next').addEventListener('click', function () { go(cur + 1); });
+  render();
 })();

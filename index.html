@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/webp" href="images/logo.webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,7 +15,7 @@
 
 <header class="site">
   <div class="wrap bar">
-    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <a class="logo" href="index.html"><span class="logo-the">The</span> <span class="logo-intern">Intern</span><i aria-hidden="true"></i></a>
     <nav class="main" aria-label="Main">
       <a href="index.html" aria-current="page">Home</a>
       <a href="journal.html">Weekly Journal</a>
@@ -29,61 +29,83 @@
 
 <!-- HOME -->
 <section class="page" id="home" aria-label="Home">
-  <div class="wrap hero">
+  <div class="wrap hero hero-center">
     <div>
       <p class="eyebrow">On-the-job training · 15 weeks</p>
-      <h1>Every task holds a small clue to who I’m <em>becoming.</em></h1>
-      <p class="lede">Beyond the tasks and the hours, every experience leaves a mark.</p>
+      <h1>Between Tasks &amp; <em>Takeaways</em></h1>
+      <p class="lede">Beyond the tasks, beyond the hours, where every experience leaves a mark.</p>
       <div class="btns">
         <a class="btn solid" href="journal.html">Open my journal</a>
         <a class="btn" href="about.html">Meet the intern</a>
       </div>
     </div>
-    <div class="pic" role="img" aria-label="Office photo placeholder">Office photo</div>
   </div>
 
   <div class="band blush">
     <div class="wrap">
-      <div class="moments-head">
-        <p class="eyebrow">Tap a card to see more</p>
-        <h2>Moments every intern <em>knows</em></h2>
+      <div class="goals-head">
+        <p class="eyebrow">Highlights so far</p>
+        <h2>Highlights of <em>this OJT</em></h2>
       </div>
-      <div class="moments" id="moments">
-        <button class="moment" aria-pressed="false" data-text="Filing is a small skill with big payoffs. I now check the folder naming convention before saving anything, not after.">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 7.5l-7.8 7.8a2 2 0 0 0 2.8 2.8l8.5-8.5a3.5 3.5 0 0 0-5-5L6.3 12.6a5 5 0 0 0 7 7l6.4-6.4"/></svg>
-          <span class="q">“Where does this file go?”</span>
-        </button>
-        <button class="moment" aria-pressed="false" data-text="A second look caught a wrong date on a form. Now I double-check numbers before I hand anything over.">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg>
-          <span class="q">“Did I check that twice?”</span>
-        </button>
-        <button class="moment" aria-pressed="false" data-text="Asking early saves time. A two-minute question beats an hour of guessing.">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h12v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9z"/><path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2"/><path d="M8 3v2M12 3v2"/></svg>
-          <span class="q">“Should I ask, or figure it out?”</span>
-        </button>
-        <button class="moment" aria-pressed="false" data-text="I drafted and sent a routine reply without help, and it went out the same day.">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6-5.4-3.1-5.4 3.1 1.2-6-4.5-4.2 6.1-.7z"/></svg>
-          <span class="q">“I actually did that on my own!”</span>
-        </button>
-      </div>
-      <div class="moment-panel" id="moment-panel" aria-live="polite">
-        <p class="hint">Choose a card above to read the story behind it.</p>
+      <div class="cf" id="cf" aria-roledescription="carousel" aria-label="OJT highlights">
+        <div class="cf-stage">
+          <article class="cf-card" data-off="0">
+            <div class="cf-img"><img src="images/highlight-01.webp" alt="Group photo with fellow interns on the porch" style="object-position:50% 35%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="1">
+            <div class="cf-img"><img src="images/highlight-02.webp" alt="Lunch break in the cafeteria with the team" style="object-position:25% 50%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="2">
+            <div class="cf-img"><img src="images/highlight-03.webp" alt="Interns together on the school lawn" style="object-position:50% 40%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="3">
+            <div class="cf-img"><img src="images/highlight-04.webp" alt="Group selfie outside the office" style="object-position:70% 50%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="4">
+            <div class="cf-img"><img src="images/highlight-05.webp" alt="Sharing a meal during a busy day" style="object-position:50% 55%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="5">
+            <div class="cf-img"><video controls preload="metadata" playsinline src="videos/ojt-highlight.mp4"></video></div>
+          </article>
+          <article class="cf-card" data-off="-5">
+            <div class="cf-img"><img src="images/highlight-06.webp" alt="Working with our supervisor at the table" style="object-position:40% 50%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="-4">
+            <div class="cf-img"><img src="images/highlight-07.webp" alt="Group photo on the veranda" style="object-position:50% 50%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="-3">
+            <div class="cf-img"><img src="images/highlight-08.webp" alt="Thumbs up with the team" style="object-position:100% 50%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="-2">
+            <div class="cf-img"><img src="images/highlight-09.webp" alt="Selfie before heading out" style="object-position:50% 70%" loading="lazy"></div>
+          </article>
+          <article class="cf-card" data-off="-1">
+            <div class="cf-img"><img src="images/highlight-10.webp" alt="Selfie with the team at the office" style="object-position:60% 50%" loading="lazy"></div>
+          </article>
+        </div>
+        <div class="cf-controls">
+          <button class="arrow" id="cf-prev" aria-label="Previous highlight">←</button>
+          <div class="dots" id="cf-dots"></div>
+          <button class="arrow" id="cf-next" aria-label="Next highlight">→</button>
+        </div>
       </div>
     </div>
   </div>
 
-  <div class="band">
+  <div class="band takeaway-band">
     <div class="wrap">
       <div class="takeaway-wrap">
         <div class="takeaway" aria-roledescription="carousel" aria-label="My biggest takeaway">
           <p class="label">My biggest takeaway</p>
-          <blockquote id="slide-text">Ask early. A short question now saves hours of guessing later.</blockquote>
+          <blockquote id="slide-text"><span class="tk-title">Respect</span>Treating colleagues, supervisors, and everyone in the workplace with courtesy and consideration builds positive working relationships.</blockquote>
           <div class="controls">
             <button class="arrow" id="prev" aria-label="Previous takeaway">←</button>
             <div class="dots" id="dots">
               <button aria-label="Takeaway 1" aria-current="true"></button>
               <button aria-label="Takeaway 2" aria-current="false"></button>
               <button aria-label="Takeaway 3" aria-current="false"></button>
+              <button aria-label="Takeaway 4" aria-current="false"></button>
+              <button aria-label="Takeaway 5" aria-current="false"></button>
             </div>
             <button class="arrow" id="next" aria-label="Next takeaway">→</button>
           </div>
@@ -104,7 +126,7 @@
       <a href="organization.html">Organization</a>
       <a href="about.html">About Me</a>
     </nav>
-    <small>Week 6 of 15 · On-the-job training</small>
+    <small>Week 15 of 15 · On-the-job training</small>
     <button class="link-btn" id="to-top">Back to top</button>
   </div>
 </footer>

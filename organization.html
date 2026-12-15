@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/webp" href="images/logo.webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,7 +15,7 @@
 
 <header class="site">
   <div class="wrap bar">
-    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <a class="logo" href="index.html"><span class="logo-the">The</span> <span class="logo-intern">Intern</span><i aria-hidden="true"></i></a>
     <nav class="main" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="journal.html">Weekly Journal</a>
@@ -29,52 +29,13 @@
 
 <!-- ORGANIZATION -->
 <section class="page" id="organization" aria-label="Organization">
-  <div class="band">
-    <div class="wrap split">
-      <div class="pic sticky" role="img" aria-label="Office photo placeholder">Office photo</div>
-      <div>
-        <p class="eyebrow">Where I work</p>
-        <h1>The <em>Organization</em></h1>
-        <p class="intro-note">Department of Education, Schools Division Office of Sorsogon City.</p>
-
-        <div class="tabs" role="tablist" aria-label="Organization sections">
-          <button class="tab" role="tab" id="tab-office" aria-selected="true" aria-controls="p-office">About the office</button>
-          <button class="tab" role="tab" id="tab-dept" aria-selected="false" aria-controls="p-dept">My department</button>
-          <button class="tab" role="tab" id="tab-role" aria-selected="false" aria-controls="p-role">My role</button>
-          <button class="tab" role="tab" id="tab-sup" aria-selected="false" aria-controls="p-sup">Supervisor</button>
-        </div>
-
-        <div class="panel-box" role="tabpanel" id="p-office" aria-labelledby="tab-office">
-          <dl>
-            <dt>What it does</dt>
-            <dd>Keeps records, prepares monthly reports and answers questions from visitors and other offices.</dd>
-            <dt>Location</dt>
-            <dd>[Office address], Floor 2, Room 204</dd>
-          </dl>
-        </div>
-        <div class="panel-box" role="tabpanel" id="p-dept" aria-labelledby="tab-dept" hidden>
-          <h3>Administration</h3>
-          <p>The department coordinates schedules, supplies and the filing system used by every team in the office.</p>
-        </div>
-        <div class="panel-box" role="tabpanel" id="p-role" aria-labelledby="tab-role" hidden>
-          <h3>Office intern</h3>
-          <p>I support daily filing, data entry and front-desk support, and I help prepare the weekly summary.</p>
-        </div>
-        <div class="panel-box" role="tabpanel" id="p-sup" aria-labelledby="tab-sup" hidden>
-          <h3>[Supervisor name]</h3>
-          <p>My supervisor reviews my work each week, gives feedback on what to improve, and checks in on new tasks.</p>
-        </div>
-      </div>
-    </div>
-  </div>
   <div class="band" aria-labelledby="mvv-title">
     <div class="wrap">
       <div class="mvv-head">
         <div class="logos">
-          <div class="pic logo-slot" role="img" aria-label="DepEd logo placeholder">DepEd logo</div>
-          <div class="pic logo-slot" role="img" aria-label="Schools Division seal placeholder">Division seal</div>
+          <img class="logo-img" src="images/deped-logo.webp" alt="DepEd logo">
+          <img class="logo-img" src="images/sorsogon-seal.webp" alt="Schools Division of Sorsogon City seal">
         </div>
-        <p class="eyebrow">Our foundation</p>
         <h2 id="mvv-title">Department of Education <em>Schools Division Office of Sorsogon City</em></h2>
       </div>
       <div class="mvv-grid">
@@ -118,7 +79,7 @@
       <a href="organization.html">Organization</a>
       <a href="about.html">About Me</a>
     </nav>
-    <small>Week 6 of 15 · On-the-job training</small>
+    <small>Week 15 of 15 · On-the-job training</small>
     <button class="link-btn" id="to-top">Back to top</button>
   </div>
 </footer>

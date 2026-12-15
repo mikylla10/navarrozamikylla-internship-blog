@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/webp" href="images/logo.webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,7 +15,7 @@
 
 <header class="site">
   <div class="wrap bar">
-    <a class="logo" href="index.html">The Intern<i aria-hidden="true"></i></a>
+    <a class="logo" href="index.html"><span class="logo-the">The</span> <span class="logo-intern">Intern</span><i aria-hidden="true"></i></a>
     <nav class="main" aria-label="Main">
       <a href="index.html">Home</a>
       <a href="journal.html" aria-current="page">Weekly Journal</a>
@@ -52,7 +52,7 @@
           <div class="entry-body">
             <div class="meta">
               <div class="avatar" aria-hidden="true">TI</div>
-              <div><strong>The Intern</strong><span id="entry-date"></span> · <span>3 min read</span></div>
+              <div><strong>The Intern</strong><span id="read-time">1 min read</span></div>
             </div>
             <h2 id="entry-title"></h2>
             <p class="summary" id="entry-summary"></p>
@@ -79,7 +79,7 @@
       <a href="organization.html">Organization</a>
       <a href="about.html">About Me</a>
     </nav>
-    <small>Week 6 of 15 · On-the-job training</small>
+    <small>Week 15 of 15 · On-the-job training</small>
     <button class="link-btn" id="to-top">Back to top</button>
   </div>
 </footer>
