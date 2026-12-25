@@ -136,13 +136,27 @@ header.site .logo i{background:#1F3B33}
 .back{margin-bottom:36px}
 .folder-view-head{text-align:center;margin-bottom:28px}
 .folder-view-head .eyebrow{margin:0 auto 10px}
-.weeks{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:0 auto 36px}
-.week{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--white);font-weight:600;font-size:15px;color:var(--ink)}
-.week[aria-current="true"]{background:var(--wine);border-color:var(--wine);color:#fff}
-.week:not(:disabled):hover{border-color:var(--wine)}
 .entry{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .collage{display:grid;gap:4px;aspect-ratio:21/9;background:var(--placeholder)}
 .collage img{width:100%;height:100%;object-fit:cover;display:block;min-height:0}
+.collage img{cursor:zoom-in;transition:filter .2s}
+.collage img:hover,.collage img:focus-visible{filter:brightness(.88)}
+.viewer{position:fixed;inset:0;z-index:100;background:rgba(30,10,16,.9);display:flex;align-items:center;justify-content:center;padding:56px 72px}
+.viewer[hidden]{display:none}
+.viewer{opacity:0;transition:opacity .28s ease}
+.viewer.open{opacity:1}
+.viewer img{transition:opacity .18s ease,transform .28s ease;transform:scale(.94)}
+.viewer.open img{transform:scale(1)}
+.viewer.open img.swap{opacity:0;transform:scale(.97)}
+.viewer img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.viewer button{position:absolute;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:30px;line-height:1;cursor:pointer}
+.viewer button:hover{background:rgba(255,255,255,.28)}
+.viewer button[hidden]{display:none}
+.v-close{top:16px;right:16px}
+.v-prev{left:16px;top:50%;transform:translateY(-50%)}
+.v-next{right:16px;top:50%;transform:translateY(-50%)}
+.v-count{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#fff;font-size:14px}
+@media (max-width:600px){.viewer{padding:56px 12px}}
 .collage[data-count="2"]{grid-template-columns:1fr 1fr}
 .collage[data-count="6"]{grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr}
 .collage[data-count="3"]{grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr}

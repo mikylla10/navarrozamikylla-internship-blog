@@ -259,24 +259,54 @@
     var f = folders[openFolder];
     $('#fv-range').textContent = f.from === f.to ? 'Week ' + f.from : 'Weeks ' + f.from + '–' + f.to;
     $('#fv-title').textContent = f.name;
-    var box = $('#weeks');
-    box.innerHTML = '';
-    box.hidden = f.from === f.to;
-    for (var n = f.from; n <= f.to; n++) {
-      (function (n) {
-        var b = document.createElement('button');
-        b.className = 'week';
-        b.textContent = n;
-        b.setAttribute('aria-label', 'Week ' + n + (n > CURRENT ? ', locked' : ''));
-        b.setAttribute('aria-current', n === selected ? 'true' : 'false');
-        b.disabled = n > CURRENT;
-        b.addEventListener('click', function () {
-          if (n !== selected) { fadeSwap($('#entry'), function () { selectWeek(n); }, $('#entry')); }
-        });
-        box.appendChild(b);
-      })(n);
-    }
   }
+
+  /* Click-to-enlarge photo viewer */
+  var vw = document.createElement('div');
+  vw.className = 'viewer';
+  vw.hidden = true;
+  vw.innerHTML = '<button class="v-close" aria-label="Close">&times;</button><button class="v-prev" aria-label="Previous photo">&#8249;</button><img alt=""><button class="v-next" aria-label="Next photo">&#8250;</button><span class="v-count"></span>';
+  document.body.appendChild(vw);
+  var vList = [], vIdx = 0, vWeek = 0;
+  var vTimer;
+  function showViewer(animate) {
+    var im = vw.querySelector('img');
+    var apply = function () {
+      im.src = vList[vIdx];
+      im.alt = 'Week ' + vWeek + ' photo ' + (vIdx + 1);
+      vw.querySelector('.v-count').textContent = (vIdx + 1) + ' / ' + vList.length;
+      vw.querySelector('.v-prev').hidden = vw.querySelector('.v-next').hidden = vList.length < 2;
+      im.classList.remove('swap');
+    };
+    if (!animate) { apply(); return; }
+    im.classList.add('swap');
+    clearTimeout(vTimer);
+    vTimer = setTimeout(apply, 180);
+  }
+  function openViewer(list, i, week) {
+    clearTimeout(vTimer);
+    vList = list; vIdx = i; vWeek = week; showViewer(false);
+    vw.hidden = false;
+    document.body.style.overflow = 'hidden';
+    void vw.offsetWidth;
+    vw.classList.add('open');
+  }
+  function closeViewer() {
+    vw.classList.remove('open');
+    document.body.style.overflow = '';
+    clearTimeout(vTimer);
+    vTimer = setTimeout(function () { vw.hidden = true; }, 280);
+  }
+  function stepViewer(d) { vIdx = (vIdx + d + vList.length) % vList.length; showViewer(true); }
+  vw.addEventListener('click', function (ev) { if (ev.target === vw || ev.target.className === 'v-close') { closeViewer(); } });
+  vw.querySelector('.v-prev').addEventListener('click', function () { stepViewer(-1); });
+  vw.querySelector('.v-next').addEventListener('click', function () { stepViewer(1); });
+  document.addEventListener('keydown', function (ev) {
+    if (vw.hidden) { return; }
+    if (ev.key === 'Escape') { closeViewer(); }
+    else if (ev.key === 'ArrowLeft' && vList.length > 1) { stepViewer(-1); }
+    else if (ev.key === 'ArrowRight' && vList.length > 1) { stepViewer(1); }
+  });
 
   function selectWeek(n) {
     selected = n;
@@ -293,6 +323,10 @@
       img.src = src;
       img.alt = 'Week ' + n + ' photo ' + (k + 1);
       img.loading = 'lazy';
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
+      img.addEventListener('click', function () { openViewer(e.photos, k, n); });
+      img.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openViewer(e.photos, k, n); } });
       photos.appendChild(img);
     });
     var words = e.b.join(' ').split(/\s+/).length;
@@ -311,10 +345,10 @@
 
   $('#back').addEventListener('click', function () { fadeSwap($('#folder-view'), showFolderList, $('#folder-list')); });
   $('#week-prev').addEventListener('click', function () {
-    if (selected > 1) { fadeSwap($('#entry'), function () { selectWeek(selected - 1); }, $('#entry')); }
+    if (selected > 1) { fadeSwap($('#entry'), function () { selectWeek(selected - 1); window.scrollTo(0, 0); }, $('#entry')); }
   });
   $('#week-next').addEventListener('click', function () {
-    if (selected < CURRENT) { fadeSwap($('#entry'), function () { selectWeek(selected + 1); }, $('#entry')); }
+    if (selected < CURRENT) { fadeSwap($('#entry'), function () { selectWeek(selected + 1); window.scrollTo(0, 0); }, $('#entry')); }
   });
   renderFolders();
 })();
