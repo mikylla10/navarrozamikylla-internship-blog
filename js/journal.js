@@ -36,7 +36,7 @@
         "As our training progressed, we were assigned to the Cabid-an office, where our supervisor introduced us to the tasks we would be working on. Upon arriving, we were entrusted with a large volume of important documents that would become part of our initial assignments. This gave us our first glimpse of the responsibilities involved in the office and marked the transition from simply getting acquainted with the workplace to taking part in its actual operations.",
         "Although it was only the beginning of our training, the week gave me an opportunity to meet the people I would be working with, understand our initial responsibilities, and prepare for the tasks ahead."
       ],
-      photos: dummyPhotos(1, 3)
+      photos: ['images/week1/1.webp', 'images/week1/2.webp', 'images/week1/3.webp', 'images/week1/4.webp', 'images/week1/5.webp']
     },
     {
       t: "From Paperwork to Participation",
@@ -47,7 +47,7 @@
         "Another significant part of the week took place on August 29, when our supervisor assigned us to assist in a preparatory meeting at the SPES school for the upcoming City Meet. The discussion covered the responsibilities of coaches, the expected behavior of athletes, and other important matters concerning the event. We assisted by monitoring the attendance of participants, documenting the meeting, and handling the food arrangements, including purchasing and preparing food for those in attendance.",
         "Throughout the week, I became more familiar with administrative responsibilities and the preparations involved in organizing a school sports event. It was also an opportunity to experience how office tasks extend beyond document processing and involve coordination and assistance during actual activities."
       ],
-      photos: dummyPhotos(2, 4)
+      photos: ['images/week2/1.webp', 'images/week2/2.webp', 'images/week2/3.webp', 'images/week2/4.webp', 'images/week2/5.webp', 'images/week2/6.webp']
     },
     {
       t: "Between Meetings and Paperwork",
@@ -57,7 +57,7 @@
         "On the following days, September 2 and 3, we continued working on the Obligation Requests and other assigned documents. We focused on reviewing, correcting, and organizing the records to ensure that the necessary information was properly arranged. As we continued handling these documents, we became more familiar with the process and the attention required when preparing records for official use.",
         "Although the tasks were a continuation of our previous assignments, each activity allowed us to become more accustomed to the responsibilities entrusted to us. It was another week of learning through actual office work and contributing to the preparations for the upcoming City Meet."
       ],
-      photos: dummyPhotos(3, 5)
+      photos: ['images/week3/1.webp', 'images/week3/2.webp', 'images/week3/3.webp', 'images/week3/4.webp', 'images/week3/5.webp', 'images/week3/6.webp']
     },
     {
       t: "The Usual Workday",
@@ -67,7 +67,7 @@
         "As we worked on the assigned documents, we became more accustomed to the process and the responsibilities involved in handling official records. Although the activities were similar to those of the previous weeks, they allowed us to develop consistency in our work and become more attentive to the details required when preparing important documents.",
         "This week was a continuation of the work we had started, giving us more opportunities to practice accuracy, patience, and organization in carrying out our assigned responsibilities."
       ],
-      photos: dummyPhotos(4, 3)
+      photos: ['images/week4/1.webp', 'images/week4/2.webp']
     },
     {
       t: "Finding My Rhythm",
@@ -77,7 +77,7 @@
         "Working with these documents required us to remain attentive and organized throughout the process. Although the nature of our assignments remained similar to the previous weeks, each task gave us another opportunity to practice what we had learned and become more accustomed to the demands of the workplace.",
         "As the training progressed, I began to understand that becoming familiar with a task also meant learning to perform it with consistency and care."
       ],
-      photos: dummyPhotos(5, 4)
+      photos: ['images/week5/1.webp', 'images/week5/2.webp']
     },
     {
       t: "From Office to Fieldwork",
@@ -87,7 +87,7 @@
         "On September 26 and 27, we were assigned to assist during a meeting of coaches and other individuals involved in the upcoming City Meet at SPES Elementary School. We helped facilitate the attendance process by assisting those present at the registration table and ensuring that their attendance was properly recorded. We also helped prepare and organize the food for the attendees. Through these responsibilities, we gained experience in assisting with meeting arrangements and coordinating with different individuals involved in the preparation of the sporting event.",
         "This week gave me the opportunity to take on different responsibilities, from preparing a design template to assisting with meeting arrangements. It reminded me that OJT involves being open to different tasks and learning to adapt to the needs of the workplace."
       ],
-      photos: dummyPhotos(6, 5)
+      photos: ['images/week6/1.webp', 'images/week6/2.webp', 'images/week6/3.webp', 'images/week6/4.webp', 'images/week6/5.webp', 'images/week6/6.webp']
     },
     {
       t: "The Ongoing Routine",
