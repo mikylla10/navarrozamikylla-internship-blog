@@ -96,7 +96,7 @@
         "During my seventh week of On-the-Job Training, we continued working on the administrative documents assigned to us at the office. Our responsibilities mainly involved reviewing and arranging records, making sure that the information was properly checked and organized for further processing.",
         "As we continued handling these documents, we became more familiar with the office's document-processing procedures and the importance of maintaining accuracy in every task. Although the activities were similar to those of the previous weeks, they allowed us to practice consistency, patience, and attention to detail while carrying out our assigned responsibilities."
       ],
-      photos: dummyPhotos(7, 3)
+      photos: ['images/week7/1.webp', 'images/week7/2.webp', 'images/week7/3.webp', 'images/week7/4.webp']
     },
     {
       t: "Learning Through Unexpected Situations",
@@ -107,7 +107,7 @@
         "During these medical activities, I also encountered situations that reminded me that working with different individuals requires patience and understanding. There were instances when some coaches did not follow the instructions given by the healthcare personnel. One incident that particularly stayed with me involved a coach who became upset with a nurse after being advised not to participate in the activity due to her high blood pressure. Despite the coach's reaction, the nurse had to prioritize her health and safety. Witnessing this situation made me realize that health-related instructions should be taken seriously and respected. It also taught me that professionalism involves not only carrying out our responsibilities but also showing respect and understanding toward others, especially when decisions are made to protect our health and safety.",
         "Overall, this week gave me the opportunity to experience different responsibilities, from encoding information for an upcoming sports activity to assisting during school-based medical activities. More importantly, it taught me that being part of a workplace also means learning how to deal with different people, respect professional decisions, and understand the importance of following instructions."
       ],
-      photos: dummyPhotos(8, 4)
+      photos: ['images/week8/1.webp', 'images/week8/2.webp', 'images/week8/3.webp', 'images/week8/4.webp']
     },
     {
       t: "Keeping the Work Moving",

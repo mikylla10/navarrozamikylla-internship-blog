@@ -53,8 +53,6 @@
       if (off < -n / 2) { off += n; }
       c.setAttribute('data-off', off);
       c.setAttribute('aria-hidden', off !== 0 ? 'true' : 'false');
-      var v = c.querySelector('video');
-      if (v && off !== 0) { v.pause(); }
     });
     Array.prototype.forEach.call(dots.children, function (d, i) {
       d.setAttribute('aria-current', i === cur ? 'true' : 'false');

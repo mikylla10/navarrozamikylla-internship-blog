@@ -7,7 +7,7 @@
 <meta name="claude:search" content="Interactive mockup of a personal on-the-job training blog called The Intern, with Home, Weekly Journal, Organization and About Me pages in a wine maroon and white palette. Visitors open weekly journal folders, read entries and expand sections.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/webp" href="images/logo.webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -29,9 +29,9 @@
 
 <!-- ABOUT ME -->
 <section class="page" id="about" aria-label="About me">
-  <div class="band">
-    <div class="wrap split rev">
-      <div>
+  <div class="about-hero">
+    <div class="wrap">
+      <div class="intro">
         <p class="eyebrow">The intern</p>
         <h1>About <em>Me</em></h1>
         <p class="intro-note">[A short introduction about yourself, two or three sentences on who you are and what you bring.]</p>
@@ -40,26 +40,48 @@
           <div class="acc-item">
             <button class="acc-btn" aria-expanded="false" aria-controls="a-school" id="b-school">Course and school <span class="plus" aria-hidden="true"></span></button>
             <div class="acc-panel" id="a-school" role="region" aria-labelledby="b-school" hidden>
-              <p>[Your course, school and year level.]</p>
+              <p>Bachelor of Science and Information Technology</p>
+                <p>The Lewis College</p>
+                <p>4th Year</p> 
             </div>
           </div>
           <div class="acc-item">
             <button class="acc-btn" aria-expanded="false" aria-controls="a-goals" id="b-goals">Goals <span class="plus" aria-hidden="true"></span></button>
             <div class="acc-panel" id="a-goals" role="region" aria-labelledby="b-goals" hidden>
-              <p>[What you want to learn or build during the training.]</p>
+              <p>Goals: My goal is to continuously improve my skills, gain practical experience, and become more confident in my abilities. I aspire to grow professionally, embrace new challenges, and apply what I have learned to make meaningful contributions in the workplace.</p>
             </div>
           </div>
           <div class="acc-item">
             <button class="acc-btn" aria-expanded="false" aria-controls="a-skills" id="b-skills">Skills <span class="plus" aria-hidden="true"></span></button>
             <div class="acc-panel" id="a-skills" role="region" aria-labelledby="b-skills" hidden>
-              <p>[Tools and strengths you use, such as spreadsheets, writing or languages.]</p>
+              <ul class="skills">
+                <li><strong>Microsoft Office:</strong> Word, Excel and PowerPoint</li>
+                <li><strong>Google tools:</strong> Docs, Sheets, Slides and Drive</li>
+                <li><strong>Troubleshooting:</strong> Hardware and software</li>
+                <li><strong>Design:</strong> Figma</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
-      <div class="pic" role="img" aria-label="Your photo placeholder">Your photo</div>
+      <div class="id-wrap">
+        <svg class="lanyard" viewBox="0 0 140 112" aria-hidden="true">
+          <path class="strap-l" d="M-13 -40H20L78 90H62z" fill="#9CA3AF"/>
+          <path class="strap-r" d="M120 -40H153L78 90H62z" fill="#7B828C"/>
+          <rect class="clip" x="59" y="88" width="22" height="22" rx="4" fill="#C9CED6" stroke="#7D8590" stroke-width="3"/>
+        </svg>
+        <div class="id-card">
+          <div class="id-slot" aria-hidden="true"></div>
+          <div class="id-photo">Your photo<img src="images/id-photo.jpg" alt="My ID photo" onerror="this.remove()"></div>
+          <p class="id-name">Mikylla D. Navarroza</p>
+          <p class="id-line">BSIT-4A</p>
+          <p class="id-line">The Lewis College</p>
+          <div class="id-role">On-the-job trainee</div>
+        </div>
+      </div>
     </div>
   </div>
+
 </section>
 
 </main>
