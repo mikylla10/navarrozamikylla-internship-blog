@@ -224,7 +224,7 @@ dl{margin:0}
 @media (max-width:800px){.mvv-grid{grid-template-columns:1fr;gap:36px}}
 
 /* About Me: ID card hero */
-.about-hero{background:#F6BCCB;padding-bottom:72px;--id-wine:#5C1030}
+.about-hero{clip-path:inset(0 -100px -300px);background:#F6BCCB;padding-bottom:72px;--id-wine:#5C1030}
 .about-hero .wrap{display:grid;grid-template-columns:1fr 310px;gap:72px;align-items:start}
 .about-hero .intro{padding-top:88px}
 .about-hero .acc,.about-hero .acc-item{border-color:rgba(92,16,48,.25)}
@@ -243,6 +243,7 @@ dl{margin:0}
 .id-card.held{cursor:grabbing}
 .id-card img{pointer-events:none}
 @media (max-width:800px){.about-hero{padding-bottom:48px}.about-hero .wrap{grid-template-columns:1fr;gap:0}.about-hero .intro{order:2;padding-top:40px}.id-wrap{width:100%;max-width:310px;margin:0 auto}}
+@media (max-width:640px){.id-wrap{max-width:270px}.id-name{font-size:19px}}
 
 /* Footer */
 footer.site{background:var(--wine-deep);color:#fff;padding:56px 0 40px;margin-top:0}
