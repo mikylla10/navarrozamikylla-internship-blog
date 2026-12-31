@@ -122,7 +122,7 @@ header.site .logo i{background:#1F3B33}
 .folder .tab{position:absolute;top:0;left:0;width:42%;height:14px;border-radius:10px 10px 0 0;background:var(--tint,var(--t1));z-index:2}
 .folder .body{position:relative;z-index:3;display:flex;flex-direction:column;gap:4px;min-height:124px;padding:16px 18px;border-radius:0 12px 12px 12px;background:var(--tint,var(--t1));color:var(--ink)}
 .folder .range{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
-.folder .name{font-family:var(--heading);font-size:20px;line-height:1.2;color:var(--wine-deep)}
+.folder .name{font-family:var(--display);font-size:20px;line-height:1.2;color:var(--wine-deep)}
 .folder .open{font-size:15px;font-weight:600;color:var(--wine);margin-top:auto}
 .folder.f1{--tint:var(--t1)}
 .folder.f2{--tint:var(--t2)}
