@@ -382,3 +382,28 @@ body.leaving main,body.leaving footer.site{opacity:0;transform:translateY(-6px)}
   .deck-nav .arrow{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--wine);color:var(--wine);font-size:20px}
   .deck-count{min-width:120px;text-align:center;font-weight:600;color:var(--wine-deep)}
 }
+
+/* Home: the landing area and the highlights each fill one full screen */
+#home .hero,#home .band.blush{min-height:calc(100vh - var(--header-h,77px));min-height:calc(100svh - var(--header-h,77px));align-content:center}
+#home .band.blush{display:flex;flex-direction:column;justify-content:center;padding-top:40px;padding-bottom:40px}
+#home .band.blush>.wrap{width:100%}
+/* on wide screens, shrink the cards on short windows so the whole section fits */
+@media (min-width:801px){
+  #home .cf{--card-h:clamp(240px,calc(100vh - var(--header-h,77px) - 296px),480px);--card-h:clamp(240px,calc(100svh - var(--header-h,77px) - 296px),480px)}
+  #home .cf-stage{height:calc(var(--card-h) + 32px)}
+  #home .cf-img{height:var(--card-h)}
+  #home .cf-card{width:calc(var(--card-h) * .875);margin-left:calc(var(--card-h) * -.4375)}
+  #home .cf-card[data-off="1"]{transform:translateX(calc(var(--card-h) * .667)) translateZ(-180px) rotateY(-28deg)}
+  #home .cf-card[data-off="-1"]{transform:translateX(calc(var(--card-h) * -.667)) translateZ(-180px) rotateY(28deg)}
+  #home .cf-card[data-off="1"]:hover{transform:translateX(calc(var(--card-h) * .698)) translateZ(-110px) rotateY(-18deg)}
+  #home .cf-card[data-off="-1"]:hover{transform:translateX(calc(var(--card-h) * -.698)) translateZ(-110px) rotateY(18deg)}
+}
+.cf-img video{width:100%;height:100%;object-fit:contain;display:block;background:var(--placeholder)}
+/* ID card details */
+.id-top{background:var(--id-wine);color:#fff;padding:14px 14px 13px;border-bottom:5px solid #F6BCCB}
+.id-top .id-slot{margin:0 auto 12px}
+.id-school{font-family:var(--heading);font-size:19px;line-height:1.2;margin:0}
+.id-sub{font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;opacity:.85;margin:3px 0 0}
+.id-card .id-photo{margin:36px auto 0;border:3px solid var(--id-wine);border-radius:12px;box-shadow:0 0 0 4px #FBE3EA}
+.id-card .id-name{margin-top:16px}
+.id-card .id-role{margin-top:36px}

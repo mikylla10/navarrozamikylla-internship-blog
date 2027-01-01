@@ -52,20 +52,34 @@
   var cf = document.getElementById('cf');
   if (!cf) { return; }
   var cards = Array.prototype.slice.call(cf.querySelectorAll('.cf-card'));
-  var dots = document.getElementById('cf-dots');
   var n = cards.length, cur = 0;
-  cards.forEach(function (_, i) {
-    var b = document.createElement('button');
-    b.setAttribute('aria-label', 'Highlight ' + (i + 1));
-    b.addEventListener('click', function () { go(i); });
-    dots.appendChild(b);
-  });
   function go(i) { cur = (i + n) % n; render(); play(); }
   /* move on by itself every 5 seconds; wait while the mouse is over the photos */
   var timer, hovering = false;
   function play() {
     clearTimeout(timer);
+    var v = cards[cur].querySelector('video');
+    if (v && !v.ended && !v.error) { return; } /* let the video finish first */
     if (!hovering) { timer = setTimeout(function () { go(cur + 1); }, 5000); }
+  }
+  /* a video card plays (muted) while it is in front, then the carousel moves on */
+  cards.forEach(function (c, i) {
+    var v = c.querySelector('video');
+    if (!v) { return; }
+    v.addEventListener('ended', function () { if (i === cur && !hovering) { go(cur + 1); } });
+  });
+  function setVideo(v, front) {
+    v.controls = front;
+    if (!front) { v.pause(); return; }
+    v.muted = true;
+    v.currentTime = 0;
+    var started = v.play();
+    if (started) {
+      started.catch(function () {
+        clearTimeout(timer);
+        timer = setTimeout(function () { go(cur + 1); }, 5000);
+      });
+    }
   }
   var stage = cf.querySelector('.cf-stage');
   stage.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovering = true; play(); } });
@@ -77,13 +91,21 @@
       if (off < -n / 2) { off += n; }
       c.setAttribute('data-off', off);
       c.setAttribute('aria-hidden', off !== 0 ? 'true' : 'false');
-    });
-    Array.prototype.forEach.call(dots.children, function (d, i) {
-      d.setAttribute('aria-current', i === cur ? 'true' : 'false');
+      var v = c.querySelector('video');
+      if (v) { setVideo(v, off === 0); }
     });
   }
   document.getElementById('cf-prev').addEventListener('click', function () { go(cur - 1); });
   document.getElementById('cf-next').addEventListener('click', function () { go(cur + 1); });
   render();
   play();
+})();
+
+/* tell the stylesheet how tall the top bar is, so full-screen sections fit under it */
+(function () {
+  var header = document.querySelector('header.site');
+  if (!header) { return; }
+  function measure() { document.documentElement.style.setProperty('--header-h', header.offsetHeight + 'px'); }
+  measure();
+  window.addEventListener('resize', measure);
 })();
