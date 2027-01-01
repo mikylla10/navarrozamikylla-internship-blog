@@ -87,7 +87,7 @@
         "On September 26 and 27, we were assigned to assist during a meeting of coaches and other individuals involved in the upcoming City Meet at SPES Elementary School. We helped facilitate the attendance process by assisting those present at the registration table and ensuring that their attendance was properly recorded. We also helped prepare and organize the food for the attendees. Through these responsibilities, we gained experience in assisting with meeting arrangements and coordinating with different individuals involved in the preparation of the sporting event.",
         "This week gave me the opportunity to take on different responsibilities, from preparing a design template to assisting with meeting arrangements. It reminded me that OJT involves being open to different tasks and learning to adapt to the needs of the workplace."
       ],
-      photos: ['images/week6/1.webp', 'images/week6/2.webp', 'images/week6/3.webp', 'images/week6/4.webp', 'images/week6/5.webp', 'images/week6/6.webp']
+      photos: ['images/week6/3.webp', 'images/week6/4.webp', 'images/week6/5.webp', 'images/week6/6.webp', 'images/week6/7.webp', 'images/week6/8.webp']
     },
     {
       t: "The Ongoing Routine",
