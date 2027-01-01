@@ -30,6 +30,21 @@
   $('#prev').addEventListener('click', function () { showTakeaway(current - 1); });
   $('#next').addEventListener('click', function () { showTakeaway(current + 1); });
   showTakeaway(0);
+
+  /* keep the box one size: make room for the longest takeaway at this screen width */
+  function fitTakeaways() {
+    var shown = textEl.innerHTML, tallest = 0;
+    textEl.style.minHeight = '0';
+    takeaways.forEach(function (t) {
+      textEl.innerHTML = t;
+      tallest = Math.max(tallest, textEl.offsetHeight);
+    });
+    textEl.innerHTML = shown;
+    textEl.style.minHeight = tallest + 'px';
+  }
+  fitTakeaways();
+  window.addEventListener('resize', fitTakeaways);
+  if (document.fonts) { document.fonts.ready.then(fitTakeaways); }
 })();
 
 /* Highlights: 3D cover-flow carousel */

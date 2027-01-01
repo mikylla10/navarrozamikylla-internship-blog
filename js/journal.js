@@ -96,7 +96,7 @@
         "During my seventh week of On-the-Job Training, we continued working on the administrative documents assigned to us at the office. Our responsibilities mainly involved reviewing and arranging records, making sure that the information was properly checked and organized for further processing.",
         "As we continued handling these documents, we became more familiar with the office's document-processing procedures and the importance of maintaining accuracy in every task. Although the activities were similar to those of the previous weeks, they allowed us to practice consistency, patience, and attention to detail while carrying out our assigned responsibilities."
       ],
-      photos: ['images/week7/1.webp', 'images/week7/2.webp', 'images/week7/3.webp']
+      photos: ['images/week7/3.webp']
     },
     {
       t: "Learning Through Unexpected Situations",
@@ -117,7 +117,7 @@
         "As we worked on the different records, we continued practicing accuracy and attention to detail when entering information. Although we had already become familiar with encoding tasks from our previous assignments, this week gave us more opportunities to improve our skills and become more comfortable handling different sets of information.",
         "This week was another opportunity to strengthen the skills we had been developing throughout our training. It reminded me that even familiar tasks require focus, consistency, and responsibility to ensure that the work is properly completed."
       ],
-      photos: dummyPhotos(9, 5)
+      photos: ['images/week9/1.webp', 'images/week9/2.webp']
     },
     {
       t: "Supporting the Preparations",
@@ -128,7 +128,7 @@
         "By October 26, our assigned activities had become lighter, and we no longer had major tasks to work on. Nevertheless, the responsibilities we handled throughout the week allowed us to contribute to different aspects of the event preparations.",
         "This week gave me another opportunity to experience the work involved in organizing a school sports event. From assisting with medical activities to preparing certificates and organizing supplies, I learned that even tasks performed behind the scenes play an important role in making an event possible."
       ],
-      photos: dummyPhotos(10, 3)
+      photos: ['images/week10/1.webp', 'images/week10/2.webp', 'images/week10/3.webp', 'images/week10/4.webp', 'images/week10/5.webp', 'images/week10/6.webp', 'images/week10/7.webp']
     },
     {
       t: "Continuing the Office Work",
@@ -137,7 +137,7 @@
         "After several weeks of assisting with the preparations and activities for the City Meet, we spent November 3 and 4 returning to our usual office responsibilities. Most of our time was devoted to attending to paperwork and handling the documents assigned to us.",
         "It was a quieter part of our OJT journey compared to the previous weeks, which involved medical activities and event preparations. This time, we focused on the tasks waiting for us at the office and continued with the work entrusted to our team."
       ],
-      photos: dummyPhotos(11, 4)
+      photos: ['images/week11/1.webp', 'images/week11/2.webp']
     },
     {
       t: "A Week of Encoding",
@@ -146,7 +146,7 @@
         "During my twelfth week of On-the-Job Training, our assigned responsibilities mainly involved encoding. We spent the week entering information into the office records and working on the data assigned to us. Compared to the previous week, which focused more on handling paperwork, this week was centered on encoding tasks and updating information.",
         "It was another regular week at the office, with most of our time spent working behind our computers and completing the assigned encoding tasks."
       ],
-      photos: dummyPhotos(12, 5)
+      photos: ['images/week12/1.webp', 'images/week12/2.webp']
     },
     {
       t: "Preparing for the Next Sporting Event",
@@ -155,7 +155,7 @@
         "During my thirteenth week of On-the-Job Training, our tasks focused on preparing and organizing documents for the athletes who would be involved in the upcoming Palarong Bicol. We spent the week printing and processing the necessary documents, as well as checking the requirements submitted by the athletes to ensure that they were correct and complete.",
         "This task required us to go through the submitted documents carefully and identify any missing or incorrect requirements that needed attention. It was another part of the preparations for a major sporting event, allowing us to contribute to the administrative work needed before the athletes could participate."
       ],
-      photos: dummyPhotos(13, 3)
+      photos: ['images/week13/3.webp', 'images/week13/2.webp', 'images/week13/1.webp']
     },
     {
       t: "Preparing Records and Resources",
@@ -164,7 +164,7 @@
         "During my fourteenth week of On-the-Job Training, we were assigned tasks related to the preparations for the upcoming Palarong Bicol. One of our responsibilities was to locate important certificates from the previous event. This involved going through existing records to find the specific documents needed by the office.",
         "We were also tasked with encoding the supplies that would be used for Palarong Bicol. Through this assignment, we helped organize and record the necessary resources for the upcoming event. Although our tasks were mostly administrative, they were part of the preparations that needed to be completed before the event could take place."
       ],
-      photos: dummyPhotos(14, 4)
+      photos: ['images/week14/1.webp', 'images/week14/2.webp', 'images/week14/3.webp']
     },
     {
       t: "From First Day to Last",
@@ -176,7 +176,7 @@
         "I am especially grateful to our supervisor, Sir Ruel Frago, together with Ma'am Isabella and Sir Patrick, for their guidance, patience, and support throughout our training. They entrusted us with different responsibilities and gave us opportunities to learn through actual workplace experiences. I truly appreciate everything they have taught us and the chance to work alongside them.",
         "December 9 marked the end of my OJT journey, but the experiences, memories, and lessons I gained will remain with me as I take my next steps beyond college."
       ],
-      photos: dummyPhotos(15, 5)
+      photos: ['images/week15/1.webp', 'images/week15/2.webp', 'images/week15/3.webp', 'images/week15/4.webp']
     }
   ];
   var selected = CURRENT;
@@ -329,8 +329,6 @@
       img.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openViewer(e.photos, k, n); } });
       photos.appendChild(img);
     });
-    var words = e.b.join(' ').split(/\s+/).length;
-    $('#read-time').textContent = Math.max(1, Math.round(words / 200)) + ' min read';
     var body = $('#entry-body');
     body.innerHTML = '';
     e.b.forEach(function (txt) {
