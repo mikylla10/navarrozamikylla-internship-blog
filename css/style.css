@@ -409,8 +409,9 @@ body.leaving main,body.leaving footer.site{opacity:0;transform:translateY(-6px)}
 .id-card .id-photo{margin:36px auto 0;border:3px solid var(--id-wine);border-radius:12px;box-shadow:0 0 0 4px #FBE3EA}
 .id-card .id-name{margin-top:16px}
 .id-card .id-role{margin-top:36px}
-/* week number and title sit inside the entry card */
-.entry .folder-view-head{margin:0;padding:32px 24px 24px;text-align:center}
-.entry .folder-view-head .eyebrow{font-size:18px;font-weight:700;color:var(--wine);margin:0 auto 8px}
-.entry .folder-view-head h1{font-size:clamp(28px,3.4vw,40px);line-height:1.2;color:var(--wine-deep);margin:0}
-.entry .collage{margin-left:auto;margin-right:auto}
+/* week number and title in a maroon band at the top of the entry card, same colour as the footer */
+#folder-view .folder-view-head{background:var(--wine-deep);border-radius:16px 16px 0 0;margin:0 0 28px;padding:32px 24px;text-align:center}
+#folder-view .folder-view-head .eyebrow{font-size:18px;font-weight:700;color:#fff;margin:0 auto 8px}
+#folder-view .folder-view-head h1{font-size:clamp(28px,3.4vw,40px);line-height:1.2;color:#fff;margin:0}
+/* organization name on one line (phones are too narrow, so it wraps there) */
+@media (min-width:641px){.mvv-head h2{max-width:none;white-space:nowrap;font-size:min(32px,2.6vw)}}
