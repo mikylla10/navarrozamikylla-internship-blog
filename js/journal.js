@@ -143,8 +143,8 @@
       t: "A Week of Encoding",
       s: '',
       b: [
-        "During my twelfth week of On-the-Job Training, our assigned responsibilities mainly involved encoding. We spent the week entering information into the office records and working on the data assigned to us. Compared to the previous week, which focused more on handling paperwork, this week was centered on encoding tasks and updating information.",
-        "It was another regular week at the office, with most of our time spent working behind our computers and completing the assigned encoding tasks."
+        "During my twelfth week of On-the-Job Training, our assigned responsibilities mainly involved encoding. We spent the week entering information into office records and working on the data assigned to us. Aside from our encoding tasks, we also assisted during a meeting, helping with the preparations and other tasks needed throughout the activity.",
+        "Compared to the previous week, which focused more on handling paperwork, this week allowed us to experience both office encoding responsibilities and assisting during an office meeting. It was another productive week that gave us more opportunities to contribute and learn through our assigned tasks."
       ],
       photos: ['images/week12/1.webp', 'images/week12/2.webp']
     },

@@ -60,7 +60,16 @@
     b.addEventListener('click', function () { go(i); });
     dots.appendChild(b);
   });
-  function go(i) { cur = (i + n) % n; render(); }
+  function go(i) { cur = (i + n) % n; render(); play(); }
+  /* move on by itself every 5 seconds; wait while the mouse is over the photos */
+  var timer, hovering = false;
+  function play() {
+    clearTimeout(timer);
+    if (!hovering) { timer = setTimeout(function () { go(cur + 1); }, 5000); }
+  }
+  var stage = cf.querySelector('.cf-stage');
+  stage.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') { hovering = true; play(); } });
+  stage.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse') { hovering = false; play(); } });
   function render() {
     cards.forEach(function (c, i) {
       var off = i - cur;
@@ -76,4 +85,5 @@
   document.getElementById('cf-prev').addEventListener('click', function () { go(cur - 1); });
   document.getElementById('cf-next').addEventListener('click', function () { go(cur + 1); });
   render();
+  play();
 })();
