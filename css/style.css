@@ -350,15 +350,15 @@ body.leaving main,body.leaving footer.site{opacity:0;transform:translateY(-6px)}
 .folder .tab{font-size:0}
 .deck-nav{display:none}
 @media (max-width:640px){
-  .folders{display:block;position:relative;height:322px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-  .folders .folder{position:absolute;top:84px;left:0;right:0;margin:0 auto;width:100%;max-width:340px;height:236px;padding-top:28px;transform-origin:50% 0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s}
+  .folders{display:block;position:relative;height:354px;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+  .folders .folder{position:absolute;top:84px;left:0;right:0;margin:0 auto;width:100%;max-width:340px;height:268px;padding-top:28px;transform-origin:50% 0;transition:transform .45s cubic-bezier(.2,.7,.2,1),opacity .35s}
   .folders .folder .paper{display:none}
   .folders .folder .tab{height:30px;width:36%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--wine-deep);z-index:2}
   .folders .folder.f4 .tab{color:#fff}
   .folders .folder:nth-child(3n+2) .tab{left:32%}
   .folders .folder:nth-child(3n) .tab{left:64%}
   .folders .folder .body{border-radius:12px;box-shadow:0 -3px 14px rgba(74,20,32,.18);padding:24px 22px;transform:none}
-  .folders .folder .name{font-size:28px}
+  .folders .folder .name{font-size:clamp(30px,10vw,38px);font-weight:600;line-height:1.12}
   .folders .folder[data-deck="0"]{z-index:5}
   .folders .folder[data-deck="1"] .body>*,.folders .folder[data-deck="2"] .body>*,.folders .folder[data-deck="3"] .body>*{visibility:hidden}
   .folders .folder[data-deck="1"]{z-index:4;transform:translateY(-28px) scale(.95)}
