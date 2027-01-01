@@ -57,7 +57,7 @@
         "On the following days, September 2 and 3, we continued working on the Obligation Requests and other assigned documents. We focused on reviewing, correcting, and organizing the records to ensure that the necessary information was properly arranged. As we continued handling these documents, we became more familiar with the process and the attention required when preparing records for official use.",
         "Although the tasks were a continuation of our previous assignments, each activity allowed us to become more accustomed to the responsibilities entrusted to us. It was another week of learning through actual office work and contributing to the preparations for the upcoming City Meet."
       ],
-      photos: ['images/week3/1.webp', 'images/week3/2.webp', 'images/week3/3.webp', 'images/week3/4.webp', 'images/week3/5.webp', 'images/week3/6.webp']
+      photos: ['images/week3/1.webp', 'images/week3/2.webp', 'images/week3/4.webp', 'images/week3/6.webp']
     },
     {
       t: "The Usual Workday",
@@ -96,7 +96,7 @@
         "During my seventh week of On-the-Job Training, we continued working on the administrative documents assigned to us at the office. Our responsibilities mainly involved reviewing and arranging records, making sure that the information was properly checked and organized for further processing.",
         "As we continued handling these documents, we became more familiar with the office's document-processing procedures and the importance of maintaining accuracy in every task. Although the activities were similar to those of the previous weeks, they allowed us to practice consistency, patience, and attention to detail while carrying out our assigned responsibilities."
       ],
-      photos: ['images/week7/1.webp', 'images/week7/2.webp', 'images/week7/3.webp', 'images/week7/4.webp']
+      photos: ['images/week7/1.webp', 'images/week7/2.webp', 'images/week7/3.webp']
     },
     {
       t: "Learning Through Unexpected Situations",

@@ -139,7 +139,7 @@ header.site .logo i{background:#1F3B33}
 .folder-view-head{text-align:center;margin-bottom:28px}
 .folder-view-head .eyebrow{margin:0 auto 10px}
 .entry{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.collage{display:grid;gap:4px;aspect-ratio:21/9;background:var(--placeholder)}
+.collage{display:grid;gap:4px;width:calc(100% - 32px);max-width:780px;margin:28px auto 0;border-radius:10px;overflow:hidden;aspect-ratio:21/9;background:var(--placeholder)}
 .collage img{width:100%;height:100%;object-fit:cover;display:block;min-height:0}
 .collage img{cursor:zoom-in;transition:filter .2s}
 .collage img:hover,.collage img:focus-visible{filter:brightness(.88)}
@@ -224,7 +224,7 @@ dl{margin:0}
 @media (max-width:800px){.mvv-grid{grid-template-columns:1fr;gap:36px}}
 
 /* About Me: ID card hero */
-.about-hero{clip-path:inset(0 -100px -300px);background:#F6BCCB;padding-bottom:72px;--id-wine:#5C1030}
+.about-hero{clip-path:inset(0 -100px -300px);background:var(--paper);padding-bottom:72px;--id-wine:#5C1030}
 .about-hero .wrap{display:grid;grid-template-columns:1fr 310px;gap:72px;align-items:start}
 .about-hero .intro{padding-top:88px}
 .about-hero .acc,.about-hero .acc-item{border-color:rgba(92,16,48,.25)}
@@ -233,7 +233,7 @@ dl{margin:0}
 .lanyard{display:block;width:140px;height:112px;margin:0 auto -12px;position:relative;z-index:1;overflow:visible}
 .id-card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 22px 40px rgba(92,16,48,.25);text-align:center}
 .id-slot{width:58px;height:9px;border-radius:999px;background:#F6BCCB;margin:20px auto 14px}
-.id-photo{position:relative;margin:0 18px;aspect-ratio:1/1;border-radius:8px;overflow:hidden;background:var(--placeholder);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px}
+.id-photo{position:relative;width:130px;margin:calc(50% - 70px) auto;aspect-ratio:1/1;border:1px solid var(--line);border-radius:4px;overflow:hidden;background:var(--placeholder);display:flex;align-items:center;justify-content:center;color:var(--mute);font-size:14px}
 .id-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .id-name{font-family:var(--heading);font-size:25px;line-height:1.2;color:var(--id-wine);margin:12px 18px 4px}
 .id-line{color:var(--mute);font-size:15px;margin:0 18px 2px}
@@ -292,11 +292,11 @@ body{overflow-x:clip}
   .btns{gap:10px}
   .btns .btn{flex:1 1 auto}
   .journal-head{margin-bottom:36px}
-  .collage,.collage[data-count="4"],.collage[data-count="5"],.collage[data-count="6"]{aspect-ratio:1/1}
+  .collage,.collage[data-count="4"],.collage[data-count="5"],.collage[data-count="6"]{aspect-ratio:4/3}
   .collage[data-count="5"]{grid-template-columns:repeat(2,1fr);grid-template-rows:2fr 1fr 1fr}
   .collage[data-count="5"] img:first-child{grid-column:span 2;grid-row:span 1}
   .collage[data-count="6"]{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
-  .collage[data-count="4"]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:3/4}
+  .collage[data-count="4"]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:1/1}
   .collage[data-count="3"]{aspect-ratio:4/3}
   .collage[data-count="2"]{aspect-ratio:4/3}
   .entry-body{padding:22px 18px 28px}
