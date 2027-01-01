@@ -82,8 +82,8 @@
   /* coming back from an entry, keep the week you were reading in front */
   var list = document.getElementById('folder-list');
   new MutationObserver(function () {
-    var week = /^Week (\d+)/.exec(document.getElementById('entry-title').textContent);
-    if (!list.hidden && week) { go(week[1] - 1); }
+    var week = document.getElementById('entry').getAttribute('data-week');
+    if (!list.hidden && week) { go(week - 1); }
   }).observe(list, { attributes: true, attributeFilter: ['hidden'] });
 
   if (phone.addEventListener) { phone.addEventListener('change', draw); }

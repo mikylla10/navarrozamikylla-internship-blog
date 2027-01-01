@@ -312,7 +312,7 @@
     selected = n;
     openFolder = folderFor(n);
     var e = entries[n - 1];
-    $('#entry-title').textContent = 'Week ' + n + ': ' + e.t;
+    $('#entry').setAttribute('data-week', n);
     $('#entry-summary').textContent = e.s;
     $('#entry-summary').hidden = !e.s;
     var photos = $('#entry-photos');
@@ -329,6 +329,8 @@
       img.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); openViewer(e.photos, k, n); } });
       photos.appendChild(img);
     });
+    var words = e.b.join(' ').split(/\s+/).length;
+    $('#read-time').textContent = Math.max(1, Math.round(words / 200)) + ' min read';
     var body = $('#entry-body');
     body.innerHTML = '';
     e.b.forEach(function (txt) {

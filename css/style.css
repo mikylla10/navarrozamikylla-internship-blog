@@ -178,7 +178,9 @@ header.site .logo i{background:#1F3B33}
 .collage img[src$="week15/4.webp"]{grid-area:1/1/3/2}
 .collage[data-count="8"]{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;aspect-ratio:2/1}
 .entry-body{padding:32px 40px 40px}
-.entry h2{margin:0 0 12px;font-size:clamp(26px,3vw,34px)}
+.meta{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--mute);margin-bottom:22px}
+.avatar{width:40px;height:40px;border-radius:50%;background:var(--wine);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+.meta strong{display:block;color:var(--ink);font-weight:600;font-size:15px}
 .entry .summary{font-size:18px;color:var(--mute);margin:0 0 20px}
 .week-nav{display:flex;justify-content:space-between;margin-top:28px}
 .week-nav .btn{min-width:160px}
@@ -407,3 +409,8 @@ body.leaving main,body.leaving footer.site{opacity:0;transform:translateY(-6px)}
 .id-card .id-photo{margin:36px auto 0;border:3px solid var(--id-wine);border-radius:12px;box-shadow:0 0 0 4px #FBE3EA}
 .id-card .id-name{margin-top:16px}
 .id-card .id-role{margin-top:36px}
+/* week number and title sit inside the entry card */
+.entry .folder-view-head{margin:0;padding:32px 24px 24px;text-align:center}
+.entry .folder-view-head .eyebrow{font-size:18px;font-weight:700;color:var(--wine);margin:0 auto 8px}
+.entry .folder-view-head h1{font-size:clamp(28px,3.4vw,40px);line-height:1.2;color:var(--wine-deep);margin:0}
+.entry .collage{margin-left:auto;margin-right:auto}
