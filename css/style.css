@@ -169,8 +169,10 @@ header.site .logo i{background:#1F3B33}
 .collage[data-count="4"]{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr;aspect-ratio:5/2}
 .collage[data-count="7"]{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr 1fr;aspect-ratio:16/9}
 .collage[data-count="7"] img:first-child{grid-column:span 2}
-/* week 15: the last photo is the landscape certificates, so it gets a wide slot and is not cut off */
-.collage[data-count="4"]:has(img[src*="week15/"]){grid-template-columns:.75fr .75fr .75fr 1.333fr;aspect-ratio:3.58/1}
+/* week 15: the group photo (1) and the certificates (4) are big, photos 2 and 3 are stacked beside them */
+.collage[data-count="4"]:has(img[src*="week15/"]){grid-template-columns:1.333fr .75fr .45fr;grid-template-rows:1fr 1fr;aspect-ratio:2.53/1}
+.collage img[src$="week15/1.webp"]{grid-area:1/2/3/3}
+.collage img[src$="week15/4.webp"]{grid-area:1/1/3/2}
 .entry-body{padding:32px 40px 40px}
 .entry h2{margin:0 0 12px;font-size:clamp(26px,3vw,34px)}
 .entry .summary{font-size:18px;color:var(--mute);margin:0 0 20px}
@@ -299,8 +301,9 @@ body{overflow-x:clip}
   .collage[data-count="6"]{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(3,1fr)}
   .collage[data-count="4"]{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;aspect-ratio:1/1}
   .collage[data-count="7"]{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,1fr);aspect-ratio:3/4}
-  .collage[data-count="4"]:has(img[src*="week15/"]){grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1.7fr;aspect-ratio:4/5}
-  .collage[data-count="4"] img[src$="week15/4.webp"]{grid-column:span 3}
+  .collage[data-count="4"]:has(img[src*="week15/"]){grid-template-columns:1fr 1fr;grid-template-rows:1.7fr 1fr 1fr;aspect-ratio:3/5}
+  .collage img[src$="week15/4.webp"]{grid-area:1/1/2/3}
+  .collage img[src$="week15/1.webp"]{grid-area:2/1/4/2}
   .collage[data-count="3"]{aspect-ratio:4/3}
   .collage[data-count="2"]{aspect-ratio:4/3}
   .entry-body{padding:22px 18px 28px}

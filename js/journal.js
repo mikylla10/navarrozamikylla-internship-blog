@@ -176,7 +176,7 @@
         "I am especially grateful to our supervisor, Sir Ruel Frago, together with Ma'am Isabella and Sir Patrick, for their guidance, patience, and support throughout our training. They entrusted us with different responsibilities and gave us opportunities to learn through actual workplace experiences. I truly appreciate everything they have taught us and the chance to work alongside them.",
         "December 9 marked the end of my OJT journey, but the experiences, memories, and lessons I gained will remain with me as I take my next steps beyond college."
       ],
-      photos: ['images/week15/1.webp', 'images/week15/2.webp', 'images/week15/3.webp', 'images/week15/4.webp']
+      photos: ['images/week15/4.webp', 'images/week15/1.webp', 'images/week15/2.webp', 'images/week15/3.webp']
     }
   ];
   var selected = CURRENT;
